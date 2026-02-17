@@ -1,0 +1,10 @@
+<suite name="AutomationSuite">
+
+    <test name="EcommerceTests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>

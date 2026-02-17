@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Eclipse
+bin/
+.settings/
+.project
+.classpath
+
+# TestNG
+test-output/
+
+# Reports & Screenshots
+screenshots/
+reports/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
